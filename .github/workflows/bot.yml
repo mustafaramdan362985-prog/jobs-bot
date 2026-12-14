@@ -36,6 +36,7 @@ jobs:
             python probe_sources.py
           else
             python bot.py "$mode"
+            python probe_sources.py
           fi
       - name: save state and page
         run: |
