@@ -29,6 +29,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: run bot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python bot.py "${{ github.event.inputs.mode || 'run' }}"
       - name: save state and page
         run: |
