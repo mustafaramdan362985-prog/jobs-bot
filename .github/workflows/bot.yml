@@ -2,7 +2,6 @@ name: jobs-bot
 
 on:
   schedule:
-    # كل ساعة: فحص وظايف جديدة + تقرير الصبح لو الساعة 9 بالقاهرة
     - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
@@ -31,7 +30,13 @@ jobs:
       - name: run bot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python bot.py "${{ github.event.inputs.mode || 'run' }}"
+        run: |
+          mode="${{ github.event.inputs.mode || 'run' }}"
+          if [ "$mode" = "probe" ]; then
+            python probe_sources.py
+          else
+            python bot.py "$mode"
+          fi
       - name: save state and page
         run: |
           git config user.name "jobs-bot"
