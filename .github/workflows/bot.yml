@@ -1,0 +1,43 @@
+name: jobs-bot
+
+on:
+  schedule:
+    # كل ساعة: فحص وظايف جديدة + تقرير الصبح لو الساعة 9 بالقاهرة
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run | probe | daily"
+        required: false
+        default: "run"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: jobs-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: run bot
+        run: python bot.py "${{ github.event.inputs.mode || 'run' }}"
+      - name: save state and page
+        run: |
+          git config user.name "jobs-bot"
+          git config user.email "jobs-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "state: $(date -u +%FT%TZ)"
+            git push
+          fi
