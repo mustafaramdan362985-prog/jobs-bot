@@ -30,6 +30,11 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 REPO = os.environ.get("GITHUB_REPOSITORY", "").strip()   # "owner/repo" inside Actions
 SERVER_URL = os.environ.get("GITHUB_SERVER_URL", "https://github.com").rstrip("/")
+OWNER, _, REPO_NAME = REPO.partition("/")
+PAGES_URL = (os.environ.get("PAGES_URL", "").strip()
+             or ("https://%s.github.io/%s/" % (OWNER.lower(), REPO_NAME)
+                 if OWNER and REPO_NAME else
+                 "https://mustafaramdan362985-prog.github.io/jobs-bot/"))
 
 try:
     from zoneinfo import ZoneInfo
@@ -305,7 +310,7 @@ def ensure_daily_issue(st, day):
         "body": ("الوظايف المطابقة اللي نزلت النهاردة (%s).\n\n"
                  "الفلتر: مهندس ميكاترونكس/كهرباء/ميكانيكا/صيانة/تكييف/موقع — خبرة 0-2 — "
                  "من غير فني أو حكومي — مصر.\n\n"
-                 "الصفحة: %s/pages" % (day, SERVER_URL)),
+                 "الصفحة: %s" % PAGES_URL),
         "labels": ["jobs"],
     })
     if created and created.get("number"):
@@ -325,6 +330,7 @@ def comment_jobs(st, jobs, day, daily=False):
     body = head + "\n\n" + "\n\n".join(md_line(j) for j in jobs[:MAX_IN_ISSUE])
     if len(jobs) > MAX_IN_ISSUE:
         body += "\n\n_و%s وظيفة كمان في الصفحة._" % (len(jobs) - MAX_IN_ISSUE)
+    body += "\n\nالصفحة: %s" % PAGES_URL
     gh("POST", "/repos/%s/issues/%s/comments" % (REPO, num), {"body": body})
 
 
