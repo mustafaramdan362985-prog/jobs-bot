@@ -2,20 +2,20 @@
 
 | source | status | bytes | job-links | job-words | content-type | server | cf |
 |---|---|---|---|---|---|---|---|
-| wuzzuf_api | 200 | 3211 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
+| wuzzuf_api | 200 | 3265 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| tanqeeb_root | 200 | 473107 | 19 | 103 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
-| tanqeeb_jobs | 404 | 0 | 0 | 0 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
-| tanqeeb_ar | 404 | 0 | 0 | 0 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
-| tanqeeb_rss | 404 | 0 | 0 | 0 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
+| tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
+| tanqeeb_jobs | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
+| tanqeeb_ar | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
+| tanqeeb_rss | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
 | jobzella_html | 200 | 108897 | 0 | 0 | text/html; charset=utf-8 | nginx |  |
 | jobzella_api | 404 | 0 | 0 | 0 | text/html; charset=utf-8 | nginx |  |
 | forasna_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | forasna_api | 200 | 58861 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | gulftalent | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | indeed_eg | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| careerjet_html | 0 | 25 | 0 | 0 |  |  |  |
+| careerjet_html | 200 | 8932 | 0 | 0 | text/html;charset=UTF-8 | nginx |  |
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
@@ -26,8 +26,8 @@
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
-status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3211 links=0 words=0
-head: { "meta": { "totalResultsCount": 4905 }, "data": [ { "type": "jobSearch", "id": "d2943892-851f-4a62-a83a-0fb94bf886c4", "attributes": { "computedFields": [ { "n
+status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3265 links=0 words=0
+head: { "meta": { "totalResultsCount": 4911 }, "data": [ { "type": "jobSearch", "id": "b5f3597d-521f-401c-8fd6-22cebe5f1da3", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -41,22 +41,22 @@ head:
 
 
 ### tanqeeb_root -> https://egypt.tanqeeb.com/
-status=200 final=https://egypt.tanqeeb.com/ar bytes=473107 links=19 words=103
-head: <!DOCTYPE html><html lang="ar" dir="rtl"><head> <title>وظائف خاليه في مصر اليوم ديسمبر 2026 - تنقيب مصر</title> <meta charset="UTF-8"> <meta name="viewport" con
+status=403 final=https://egypt.tanqeeb.com/ bytes=0 links=0 words=0
+head: 
 
 
 ### tanqeeb_jobs -> https://egypt.tanqeeb.com/en/jobs/
-status=404 final=https://egypt.tanqeeb.com/en/jobs/ bytes=0 links=0 words=0
+status=403 final=https://egypt.tanqeeb.com/en/jobs/ bytes=0 links=0 words=0
 head: 
 
 
 ### tanqeeb_ar -> https://egypt.tanqeeb.com/ar/jobs/
-status=404 final=https://egypt.tanqeeb.com/ar/jobs/ bytes=0 links=0 words=0
+status=403 final=https://egypt.tanqeeb.com/ar/jobs/ bytes=0 links=0 words=0
 head: 
 
 
 ### tanqeeb_rss -> https://egypt.tanqeeb.com/rss
-status=404 final=https://egypt.tanqeeb.com/rss bytes=0 links=0 words=0
+status=403 final=https://egypt.tanqeeb.com/rss bytes=0 links=0 words=0
 head: 
 
 
@@ -77,7 +77,7 @@ head:
 
 ### forasna_api -> https://forasna.com/api/jobs
 status=200 final=https://forasna.com/api/jobs bytes=58861 links=0 words=0
-head: { "meta": { "totalItems": "3538", "totalPages": 354, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
+head: { "meta": { "totalItems": "3540", "totalPages": 354, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
 
 
 ### gulftalent -> https://www.gulftalent.com/egypt/jobs
@@ -91,8 +91,8 @@ head:
 
 
 ### careerjet_html -> https://www.careerjet.com.eg/jobs?s=mechanical+engineer
-status=0 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=25 links=0 words=0
-head: <urlopen error timed out>
+status=200 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=8932 links=0 words=0
+head: <!DOCTYPE html> <html lang="en" dir="ltr"> <head> <meta charset="utf-8"> <title>Careerjet</title> <meta name="viewport" content="width=device-width, initial-sca
 
 
 ### careerjet_api -> http://public.api.careerjet.net/search?locale_code=en_EG&keywords=mechanical%20engineer&pagesize=10

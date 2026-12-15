@@ -491,7 +491,14 @@
   "wz-936c61c4-ecc8-4284-861e-f714cfd86122": "2026-12-15T17:44+02:00",
   "wz-68c38986-f000-4d2a-98e5-ac6bebc01f07": "2026-12-15T17:44+02:00",
   "wz-deac732c-a2aa-47cc-9a6f-109cc0412752": "2026-12-15T17:44+02:00",
-  "wz-0cfb3684-6ce8-4e49-80ae-0b2210a84cb9": "2026-12-15T17:44+02:00"
+  "wz-0cfb3684-6ce8-4e49-80ae-0b2210a84cb9": "2026-12-15T17:44+02:00",
+  "wz-b5f3597d-521f-401c-8fd6-22cebe5f1da3": "2026-12-15T19:34+02:00",
+  "wz-cb2b599b-3dec-4c94-9bbf-6fe22a2e4635": "2026-12-15T19:34+02:00",
+  "wz-4cfab486-6473-4e94-aaf2-9437a89da894": "2026-12-15T19:34+02:00",
+  "wz-7eebd679-522d-4cca-b4f4-b134c562e94a": "2026-12-15T19:34+02:00",
+  "wz-d67fe6ef-3e67-425b-8787-62c1c1c1c6fa": "2026-12-15T19:34+02:00",
+  "wz-acf13efe-7e0e-478b-9834-c8c353536447": "2026-12-15T19:34+02:00",
+  "wz-655e3360-9e03-4cf4-ae7f-67d9a6f5e383": "2026-12-15T19:34+02:00"
  },
  "jobs": [
   {
@@ -523,9 +530,24 @@
    "url": "https://wuzzuf.net/jobs/p/eezooa6up3t6-electrical-engineer-water-infrastructure-hesco-maritime-water-giza-egypt",
    "blob": "Electrical Engineer (Water & Infrastructure)  Water & Infrastructure Electrical Engineering",
    "added": "2026-12-14T19:46+02:00"
+  },
+  {
+   "id": "wz-655e3360-9e03-4cf4-ae7f-67d9a6f5e383",
+   "source": "Wuzzuf",
+   "title": "Architect Site Engineer",
+   "company": "",
+   "city": "Cairo",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 3,
+   "posted": "12/15/2026 17:46:29",
+   "url": "https://wuzzuf.net/jobs/p/lttmd2vaxdtp-architect-site-engineer-cairo-egypt",
+   "blob": "Architect Site Engineer Bachelor’s degree in Civil or Architectural Engineering. Fresh graduates or candidates with up to MAXIMUM 3 years of relevant experience. Good understanding of construction and finishing works. Ability to read and interpret architectural and engineering drawings. Proficiency in Microsoft Excel is a MUST. Good understanding of quantity surveying and BOQ preparation. Strong numerical, analytical and Architectural Engineering Construction Quantity Surveying Microsoft Excel AutoCAD Interior Finishing",
+   "added": "2026-12-15T19:34+02:00"
   }
  ],
- "last_run": "2026-12-15 17:44 (القاهرة)",
+ "last_run": "2026-12-15 19:34 (القاهرة)",
  "last_daily": "2026-12-15",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
