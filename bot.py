@@ -305,12 +305,13 @@ def ensure_daily_issue(st, day):
         chk = gh("GET", "/repos/%s/issues/%s" % (REPO, num))
         if chk and not chk.get("pull_request"):
             return num
+    body = ("الوظايف المطابقة اللي نزلت النهاردة (%s).\n\n" % day
+            + "الفلتر: مهندس ميكاترونكس/كهرباء/ميكانيكا/صيانة/تكييف/موقع — خبرة 0-2 — "
+              "من غير فني أو حكومي — مصر.\n\n"
+              "الصفحة: %s" % PAGES_URL)
     created = gh("POST", "/repos/%s/issues" % REPO, {
         "title": "وظايف جديدة — %s" % day,
-        "body": ("الوظايف المطابقة اللي نزلت النهاردة (%s).\n\n"
-                 "الفلتر: مهندس ميكاترونكس/كهرباء/ميكانيكا/صيانة/تكييف/موقع — خبرة 0-2 — "
-                 "من غير فني أو حكومي — مصر.\n\n"
-                 "الصفحة: %s" % PAGES_URL),
+        "body": body,
         "labels": ["jobs"],
     })
     if created and created.get("number"):
