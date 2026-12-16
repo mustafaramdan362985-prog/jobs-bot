@@ -2,7 +2,8 @@ name: jobs-bot
 
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "7 * * * *"      # hourly scan (GitHub delays scheduled runs 30-60 min)
+    - cron: "20 6 * * *"     # ~08:20 Cairo, so the delayed run lands near 09:00
   workflow_dispatch:
     inputs:
       mode:
