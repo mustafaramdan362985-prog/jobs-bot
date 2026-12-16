@@ -320,17 +320,24 @@ def ensure_daily_issue(st, day):
 
 
 def comment_jobs(st, jobs, day, daily=False):
-    if not jobs:
+    if not jobs and not daily:
         return
     num = ensure_daily_issue(st, day)
     if not num:
         return
     head = ("**تقرير الصبح** — %d وظيفة في آخر 24 ساعة" % len(jobs)) if daily \
         else ("**%d وظيفة جديدة** (%s)" % (len(jobs), now_local().strftime("%H:%M")))
-    body = head + "\n\n" + "\n\n".join(md_line(j) for j in jobs[:MAX_IN_ISSUE])
-    if len(jobs) > MAX_IN_ISSUE:
-        body += "\n\n_و%s وظيفة كمان في الصفحة._" % (len(jobs) - MAX_IN_ISSUE)
+    body = head + "\n\n"
+    if jobs:
+        body += "\n\n".join(md_line(j) for j in jobs[:MAX_IN_ISSUE])
+        if len(jobs) > MAX_IN_ISSUE:
+            body += "\n\n_و%s وظيفة كمان في الصفحة._" % (len(jobs) - MAX_IN_ISSUE)
+    else:
+        body += "_مفيش وظايف جديدة مطابقة في آخر 24 ساعة._"
     body += "\n\nالصفحة: %s" % PAGES_URL
+    if daily:
+        # @mention so GitHub always emails him, even on a thread he is not subscribed to
+        body += "\n\n@%s" % OWNER
     gh("POST", "/repos/%s/issues/%s/comments" % (REPO, num), {"body": body})
 
 
@@ -399,7 +406,7 @@ def main():
     new = scan(st)
     print("new jobs:", len(new))
     today = now_local().strftime("%Y-%m-%d")
-    if now_local().hour == 9 and st.get("last_daily") != today:
+    if now_local().hour >= 9 and st.get("last_daily") != today:   # catch up when GitHub delays the 09:00 run
         print("daily jobs:", send_daily(st))
         st["last_daily"] = today
     save_state(st)
