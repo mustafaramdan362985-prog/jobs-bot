@@ -5,10 +5,10 @@
 | wuzzuf_api | 200 | 3217 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
-| tanqeeb_jobs | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
-| tanqeeb_ar | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
-| tanqeeb_rss | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
+| tanqeeb_root | 200 | 461072 | 19 | 103 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
+| tanqeeb_jobs | 404 | 0 | 0 | 0 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
+| tanqeeb_ar | 404 | 0 | 0 | 0 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
+| tanqeeb_rss | 404 | 0 | 0 | 0 | text/html; charset=UTF-8 | Apache/2.4.71 (Debia |  |
 | jobzella_html | 200 | 108897 | 0 | 0 | text/html; charset=utf-8 | nginx |  |
 | jobzella_api | 404 | 0 | 0 | 0 | text/html; charset=utf-8 | nginx |  |
 | forasna_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
@@ -27,7 +27,7 @@
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
 status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3217 links=0 words=0
-head: { "meta": { "totalResultsCount": 4947 }, "data": [ { "type": "jobSearch", "id": "b8e9dee9-d426-4b15-b9fc-b4781b04b2a1", "attributes": { "computedFields": [ { "n
+head: { "meta": { "totalResultsCount": 4960 }, "data": [ { "type": "jobSearch", "id": "9052b426-b6e3-49b6-b066-dfd256a34ed2", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -41,22 +41,22 @@ head:
 
 
 ### tanqeeb_root -> https://egypt.tanqeeb.com/
-status=403 final=https://egypt.tanqeeb.com/ bytes=0 links=0 words=0
-head: 
+status=200 final=https://egypt.tanqeeb.com/ar bytes=461072 links=19 words=103
+head: <!DOCTYPE html><html lang="ar" dir="rtl"><head> <title>وظائف خاليه في مصر اليوم ديسمبر 2026 - تنقيب مصر</title> <meta charset="UTF-8"> <meta name="viewport" con
 
 
 ### tanqeeb_jobs -> https://egypt.tanqeeb.com/en/jobs/
-status=403 final=https://egypt.tanqeeb.com/en/jobs/ bytes=0 links=0 words=0
+status=404 final=https://egypt.tanqeeb.com/en/jobs/ bytes=0 links=0 words=0
 head: 
 
 
 ### tanqeeb_ar -> https://egypt.tanqeeb.com/ar/jobs/
-status=403 final=https://egypt.tanqeeb.com/ar/jobs/ bytes=0 links=0 words=0
+status=404 final=https://egypt.tanqeeb.com/ar/jobs/ bytes=0 links=0 words=0
 head: 
 
 
 ### tanqeeb_rss -> https://egypt.tanqeeb.com/rss
-status=403 final=https://egypt.tanqeeb.com/rss bytes=0 links=0 words=0
+status=404 final=https://egypt.tanqeeb.com/rss bytes=0 links=0 words=0
 head: 
 
 
@@ -77,7 +77,7 @@ head:
 
 ### forasna_api -> https://forasna.com/api/jobs
 status=200 final=https://forasna.com/api/jobs bytes=58861 links=0 words=0
-head: { "meta": { "totalItems": "3473", "totalPages": 348, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
+head: { "meta": { "totalItems": "3482", "totalPages": 349, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
 
 
 ### gulftalent -> https://www.gulftalent.com/egypt/jobs
