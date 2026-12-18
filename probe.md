@@ -19,7 +19,7 @@
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
+| adzuna_eg | 503 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
 | linkedin_guest | 429 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
@@ -77,7 +77,7 @@ head:
 
 ### forasna_api -> https://forasna.com/api/jobs
 status=200 final=https://forasna.com/api/jobs bytes=58861 links=0 words=0
-head: { "meta": { "totalItems": "3493", "totalPages": 350, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
+head: { "meta": { "totalItems": "3426", "totalPages": 343, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
 
 
 ### gulftalent -> https://www.gulftalent.com/egypt/jobs
@@ -111,7 +111,7 @@ head:
 
 
 ### adzuna_eg -> https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer
-status=400 final=https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer bytes=0 links=0 words=0
+status=503 final=https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer bytes=0 links=0 words=0
 head: 
 
 
