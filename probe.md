@@ -2,7 +2,7 @@
 
 | source | status | bytes | job-links | job-words | content-type | server | cf |
 |---|---|---|---|---|---|---|---|
-| wuzzuf_api | 200 | 3264 | 0 | 1 | application/vnd.api+json | cloudflare | cloudflare |
+| wuzzuf_api | 200 | 3216 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
@@ -26,8 +26,8 @@
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
-status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3264 links=0 words=1
-head: { "meta": { "totalResultsCount": 4780 }, "data": [ { "type": "jobSearch", "id": "fe07e12b-cbed-4eb3-88b3-d63bd06d6c47", "attributes": { "computedFields": [ { "n
+status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3216 links=0 words=0
+head: { "meta": { "totalResultsCount": 4784 }, "data": [ { "type": "jobSearch", "id": "931e7450-43f0-44e9-8b36-581958bc91f6", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -77,7 +77,7 @@ head:
 
 ### forasna_api -> https://forasna.com/api/jobs
 status=200 final=https://forasna.com/api/jobs bytes=58861 links=0 words=0
-head: { "meta": { "totalItems": "3287", "totalPages": 329, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
+head: { "meta": { "totalItems": "3293", "totalPages": 330, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
 
 
 ### gulftalent -> https://www.gulftalent.com/egypt/jobs
