@@ -20,14 +20,14 @@
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
-| linkedin_guest | 200 | 30109 | 10 | 38 | text/html; charset=utf-8 | cloudflare | cloudflare |
+| linkedin_guest | 200 | 30099 | 10 | 38 | text/html; charset=utf-8 | cloudflare | cloudflare |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
 status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3214 links=0 words=0
-head: { "meta": { "totalResultsCount": 4795 }, "data": [ { "type": "jobSearch", "id": "157e3491-3b05-409a-98aa-5751d43bca10", "attributes": { "computedFields": [ { "n
+head: { "meta": { "totalResultsCount": 4696 }, "data": [ { "type": "jobSearch", "id": "157e3491-3b05-409a-98aa-5751d43bca10", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -116,7 +116,7 @@ head:
 
 
 ### linkedin_guest -> https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0
-status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=30109 links=10 words=38
+status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=30099 links=10 words=38
 head: <!DOCTYPE html> <li> <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-sea
 
 
