@@ -774,7 +774,19 @@
   "wz-58079050-3d88-455d-bd64-d96cdc5cbb36": "2026-12-20T09:53+02:00",
   "wz-3a46aa7f-ff1f-41b2-b4be-0b1d94294d48": "2026-12-20T10:46+02:00",
   "wz-2a9522fb-d671-4233-89dc-3182df077667": "2026-12-20T10:46+02:00",
-  "wz-789ae9cf-2225-4d16-a3c9-c07c6f85fc9a": "2026-12-20T10:46+02:00"
+  "wz-789ae9cf-2225-4d16-a3c9-c07c6f85fc9a": "2026-12-20T10:46+02:00",
+  "wz-df055ffc-c1da-4ae9-867d-16b12600f483": "2026-12-20T11:39+02:00",
+  "wz-1ce85c31-6748-49ba-9541-7e8df8583277": "2026-12-20T11:39+02:00",
+  "wz-3b06b84a-32cc-4108-8ea0-0bacc3b6fabe": "2026-12-20T11:39+02:00",
+  "wz-536d6fda-b240-439c-9310-e43f4af7b715": "2026-12-20T11:39+02:00",
+  "wz-098151cc-2edc-4546-a515-8a64fb7ff759": "2026-12-20T11:39+02:00",
+  "wz-d1ca2b4c-ab5f-468d-8fcd-af9128f20719": "2026-12-20T11:39+02:00",
+  "wz-f02bebca-4e90-4bb6-ae3d-84f3a808c906": "2026-12-20T11:39+02:00",
+  "wz-e8ba2b7c-6f82-40b6-a0af-1a00322560fa": "2026-12-20T11:39+02:00",
+  "wz-eac5b260-d425-4b21-aad9-24bdecee9a2e": "2026-12-20T11:39+02:00",
+  "wz-614bc4e2-13b1-4633-badc-ee305dd53635": "2026-12-20T11:39+02:00",
+  "wz-9334dbde-1e5a-4719-8fde-5e28dd57415b": "2026-12-20T11:39+02:00",
+  "wz-70f940c9-3119-4f3c-a5cc-4d2136608bc0": "2026-12-20T11:39+02:00"
  },
  "jobs": [
   {
@@ -836,9 +848,24 @@
    "url": "https://wuzzuf.net/jobs/p/8o0bi97uzo5v-technical-office-engineer-egypt-for-panel-and-steel-industries-s-a-e-giza-egypt",
    "blob": "Technical Office Engineer Requirements: - Bachelor's degree in Mechanical Power Engineering. - 1–2 years of experience in a Technical Office role. - Good command of AutoCAD. - Experience in preparing and reviewing shop drawings. - Knowledge of BOQs and quantity takeoffs. - Ability to coordinate effectively with the Production Department. Engineering Technical Office AutoCAD Shop Drawings Mechanical Power Engineering",
    "added": "2026-12-17T22:44+02:00"
+  },
+  {
+   "id": "wz-9334dbde-1e5a-4719-8fde-5e28dd57415b",
+   "source": "Wuzzuf",
+   "title": "Operation Engineer",
+   "company": "PRIME TEX",
+   "city": "Cairo",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 2,
+   "posted": "12/20/2026 10:49:12",
+   "url": "https://wuzzuf.net/jobs/p/khyqtxtay56m-operation-engineer-prime-tex-cairo-egypt",
+   "blob": "Operation Engineer Bachelor’s degree in Mechanical, Electrical, Mechatronics, or Industrial Engineering. [1–3]+ years of experience in technical operations, machinery service, or industrial engineering. Ability to read technical schematics, mechanical/electrical drawings, and layout plans (AutoCAD proficiency is a plus). Strong command of Microsoft Excel and reporting tools. Excellent communication skills in English Engineering troubleshooting, systems management, process coordination, and documentation",
+   "added": "2026-12-20T11:39+02:00"
   }
  ],
- "last_run": "2026-12-20 10:46 (القاهرة)",
+ "last_run": "2026-12-20 11:39 (القاهرة)",
  "last_daily": "2026-12-20",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
