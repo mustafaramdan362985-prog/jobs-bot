@@ -921,7 +921,18 @@
   "wz-46246fd8-2037-4166-b643-253a48df463c": "2026-12-21T13:51+02:00",
   "wz-ba68448d-f2e2-43fb-89a9-0ee31330b8e1": "2026-12-21T13:51+02:00",
   "wz-40f65adf-0afb-4b1c-b6b5-e5f6ac26b02f": "2026-12-21T13:51+02:00",
-  "wz-387c9307-68ee-4084-9d52-4c4657381e1c": "2026-12-21T13:51+02:00"
+  "wz-387c9307-68ee-4084-9d52-4c4657381e1c": "2026-12-21T13:51+02:00",
+  "wz-8a7c4c5d-ce88-40ab-ba1f-49cbe3c2f46c": "2026-12-21T15:01+02:00",
+  "wz-949d2642-0ee4-4265-b567-3b3a8c465fb9": "2026-12-21T15:01+02:00",
+  "wz-e641094d-6976-46cf-a066-d952dd3a6502": "2026-12-21T15:01+02:00",
+  "wz-acd21104-f53b-4549-8037-18ac82a5dc59": "2026-12-21T15:01+02:00",
+  "wz-69967ee9-bd53-410a-9cb8-616b31405d9c": "2026-12-21T15:01+02:00",
+  "wz-79c988e9-c340-4d48-b520-0a3030ff580f": "2026-12-21T15:01+02:00",
+  "wz-064de619-e1da-4b25-93e1-d022f2e05cbe": "2026-12-21T15:01+02:00",
+  "wz-76513c01-ab43-43ea-8be9-3e6de9bb6837": "2026-12-21T15:01+02:00",
+  "wz-99f431ca-90f6-4bdb-bd8f-5d99d8dccf17": "2026-12-21T15:01+02:00",
+  "wz-a20b68a8-fae6-48c3-a6e4-5be88eac37fb": "2026-12-21T15:01+02:00",
+  "wz-30f60176-0aa8-4c5c-a0df-dfd0877663f9": "2026-12-21T15:01+02:00"
  },
  "jobs": [
   {
@@ -1013,9 +1024,24 @@
    "url": "https://wuzzuf.net/jobs/p/xj0oijye8pkb-production-engineer-gulsan-egypt-non-woven-industries-giza-egypt",
    "blob": "Production Engineer Bachelor's degree in Production, Textile, Industrial Engineering, or a related field. 0– 3 years experience as a production engineer. Excellent command of English a must. Good communication skills. Problem-solving and analytical skills. Focus on team working. Maximum 29 years old. Living in 6th of October city. Male candidates only. No military obligation. Engineering Textile Engineer Industrial Engineer English Industrial Production engineer Production Manufacturing Mechanical Engineering Plastics Engineering Printing",
    "added": "2026-12-21T12:01+02:00"
+  },
+  {
+   "id": "wz-30f60176-0aa8-4c5c-a0df-dfd0877663f9",
+   "source": "Wuzzuf",
+   "title": "Ghabbour Foundation Mechatronics Trainer",
+   "company": "GB Corp",
+   "city": "Cairo",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 2,
+   "posted": "12/21/2026 13:50:44",
+   "url": "https://wuzzuf.net/jobs/p/wvfvxgdhz1r4-ghabbour-foundation-mechatronics-trainer-gb-corp-cairo-egypt",
+   "blob": "Ghabbour Foundation Mechatronics Trainer Position Title: Mechatronic Trainer Educational Requirements: Bachelor’s degree in Automotive Engineering or Mechanical Engineering. Special Certifications or Training Required: Master Technician-level knowledge and skills in automotive technology. Required Industry Experience: 6 months to 2 years of experience as an Automotive Engineer. Technological Requirements: Good knowledge of automotive tec Engineering Automotive Training Mechatronics",
+   "added": "2026-12-21T15:01+02:00"
   }
  ],
- "last_run": "2026-12-21 13:51 (القاهرة)",
+ "last_run": "2026-12-21 15:01 (القاهرة)",
  "last_daily": "2026-12-21",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
