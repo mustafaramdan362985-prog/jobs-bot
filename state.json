@@ -881,7 +881,25 @@
   "wz-7e964b06-69a7-4e0c-9ecf-df305214138b": "2026-12-21T11:02+02:00",
   "wz-a9b8f711-902d-4754-b1bb-6aacaf041038": "2026-12-21T11:02+02:00",
   "wz-7269d6d1-82cd-447d-8f72-41e931bac911": "2026-12-21T11:02+02:00",
-  "wz-240ff811-b74c-4251-90e0-cb99171f7705": "2026-12-21T11:02+02:00"
+  "wz-240ff811-b74c-4251-90e0-cb99171f7705": "2026-12-21T11:02+02:00",
+  "wz-faaaf4de-71bc-4843-b1be-6f805b01efdf": "2026-12-21T12:01+02:00",
+  "wz-e2fca283-b0ff-4543-a0d9-a806d5b73dd2": "2026-12-21T12:01+02:00",
+  "wz-0db9e108-df9d-4d06-bbe5-6ae178af245b": "2026-12-21T12:01+02:00",
+  "wz-ff8f25d3-7060-4f40-b860-0456c20d450b": "2026-12-21T12:01+02:00",
+  "wz-8fca297c-9b9a-4723-929d-37200754dd2b": "2026-12-21T12:01+02:00",
+  "wz-692c197a-aa57-4e64-8ea0-8e48692e2402": "2026-12-21T12:01+02:00",
+  "wz-a7ec9128-9bcd-439e-949c-de6b9d31a0c6": "2026-12-21T12:01+02:00",
+  "wz-93451650-b744-435f-91c8-b1f893d10429": "2026-12-21T12:01+02:00",
+  "wz-c75e1d3e-0ff4-41ec-83bf-24a0541dd757": "2026-12-21T12:01+02:00",
+  "wz-42c6b930-6400-4c93-9030-0e21c8c8b01e": "2026-12-21T12:01+02:00",
+  "wz-7a747588-5aad-424a-8f0d-200129e7e1e1": "2026-12-21T12:01+02:00",
+  "wz-c00cc2b7-8c93-4b88-80d8-1e4100b043e2": "2026-12-21T12:01+02:00",
+  "wz-f9c7a26b-baab-4397-8462-e3960c5f5637": "2026-12-21T12:01+02:00",
+  "wz-a7a789d3-4e9d-481b-ad4e-91498eb378a4": "2026-12-21T12:01+02:00",
+  "wz-3f4a39e2-9197-4902-8030-569a3ec1282b": "2026-12-21T12:01+02:00",
+  "wz-ca18814d-67b6-4a70-ba07-d5c314d498d2": "2026-12-21T12:01+02:00",
+  "wz-144bc01a-b394-405c-a6a0-d967a9b445a8": "2026-12-21T12:01+02:00",
+  "wz-d6bb9e56-4453-4708-8670-91ee57d78026": "2026-12-21T12:01+02:00"
  },
  "jobs": [
   {
@@ -958,9 +976,24 @@
    "url": "https://wuzzuf.net/jobs/p/khyqtxtay56m-operation-engineer-prime-tex-cairo-egypt",
    "blob": "Operation Engineer Bachelor’s degree in Mechanical, Electrical, Mechatronics, or Industrial Engineering. [1–3]+ years of experience in technical operations, machinery service, or industrial engineering. Ability to read technical schematics, mechanical/electrical drawings, and layout plans (AutoCAD proficiency is a plus). Strong command of Microsoft Excel and reporting tools. Excellent communication skills in English Engineering troubleshooting, systems management, process coordination, and documentation",
    "added": "2026-12-20T11:39+02:00"
+  },
+  {
+   "id": "wz-42c6b930-6400-4c93-9030-0e21c8c8b01e",
+   "source": "Wuzzuf",
+   "title": "Production Engineer",
+   "company": "Gulsan Egypt Non-Woven Industries",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 3,
+   "posted": "12/21/2026 11:34:21",
+   "url": "https://wuzzuf.net/jobs/p/xj0oijye8pkb-production-engineer-gulsan-egypt-non-woven-industries-giza-egypt",
+   "blob": "Production Engineer Bachelor's degree in Production, Textile, Industrial Engineering, or a related field. 0– 3 years experience as a production engineer. Excellent command of English a must. Good communication skills. Problem-solving and analytical skills. Focus on team working. Maximum 29 years old. Living in 6th of October city. Male candidates only. No military obligation. Engineering Textile Engineer Industrial Engineer English Industrial Production engineer Production Manufacturing Mechanical Engineering Plastics Engineering Printing",
+   "added": "2026-12-21T12:01+02:00"
   }
  ],
- "last_run": "2026-12-21 11:02 (القاهرة)",
+ "last_run": "2026-12-21 12:01 (القاهرة)",
  "last_daily": "2026-12-21",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
