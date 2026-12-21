@@ -970,7 +970,9 @@
   "wz-691c5cee-7de8-4b58-8199-4e34d7534259": "2026-12-21T19:46+02:00",
   "wz-f8230776-6529-4e1d-abfb-b88da7590951": "2026-12-21T20:52+02:00",
   "wz-88cea1cb-bcac-4f07-b31a-c8f1d6b0b0b2": "2026-12-21T21:48+02:00",
-  "wz-174aee97-f456-4e69-b17e-d3919b41a8c4": "2026-12-21T21:48+02:00"
+  "wz-174aee97-f456-4e69-b17e-d3919b41a8c4": "2026-12-21T21:48+02:00",
+  "wz-1deb34d1-7823-4197-a07f-fd12eb947c0f": "2026-12-21T22:45+02:00",
+  "wz-3f0a21c3-25b6-41b8-a0dd-ee39e5e3d6e1": "2026-12-21T22:45+02:00"
  },
  "jobs": [
   {
@@ -1077,9 +1079,24 @@
    "url": "https://wuzzuf.net/jobs/p/wvfvxgdhz1r4-ghabbour-foundation-mechatronics-trainer-gb-corp-cairo-egypt",
    "blob": "Ghabbour Foundation Mechatronics Trainer Position Title: Mechatronic Trainer Educational Requirements: Bachelor’s degree in Automotive Engineering or Mechanical Engineering. Special Certifications or Training Required: Master Technician-level knowledge and skills in automotive technology. Required Industry Experience: 6 months to 2 years of experience as an Automotive Engineer. Technological Requirements: Good knowledge of automotive tec Engineering Automotive Training Mechatronics",
    "added": "2026-12-21T15:01+02:00"
+  },
+  {
+   "id": "wz-1deb34d1-7823-4197-a07f-fd12eb947c0f",
+   "source": "Wuzzuf",
+   "title": "Junior Oracle ERP R12.2 Functional Implementor",
+   "company": "GEMMA",
+   "city": "Cairo",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 2,
+   "posted": "12/21/2026 22:02:48",
+   "url": "https://wuzzuf.net/jobs/p/qnsgrbgc4yuy-junior-oracle-erp-r122-functional-implementor-gemma-cairo-egypt",
+   "blob": "Junior Oracle ERP R12.2 Functional Implementor Required Knowledge & Qualifications Bachelor's degree in Engineering, Industrial Engineering, Production Engineering, Accounting, Business Administration, Information Systems, or a related field. 0–2 years of experience in ERP implementation or functional support. Fresh graduates with relevant ERP or manufacturing knowledge are welcome. Basic understanding of ERP concepts and business processes. B Oracle EBS R12 Oracle e-Business Suite R12 Oracle r12 SQL Data Migration UAT Process Manufacturing (OPM) Oracle Purchasing",
+   "added": "2026-12-21T22:45+02:00"
   }
  ],
- "last_run": "2026-12-21 21:48 (القاهرة)",
+ "last_run": "2026-12-21 22:45 (القاهرة)",
  "last_daily": "2026-12-21",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
