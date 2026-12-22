@@ -14,7 +14,7 @@
 | forasna_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | forasna_api | 200 | 58861 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | gulftalent | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| indeed_eg | 401 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
+| indeed_eg | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | careerjet_html | 0 | 25 | 0 | 0 |  |  |  |
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
@@ -77,7 +77,7 @@ head:
 
 ### forasna_api -> https://forasna.com/api/jobs
 status=200 final=https://forasna.com/api/jobs bytes=58861 links=0 words=0
-head: { "meta": { "totalItems": "3439", "totalPages": 344, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
+head: { "meta": { "totalItems": "3343", "totalPages": 335, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
 
 
 ### gulftalent -> https://www.gulftalent.com/egypt/jobs
@@ -86,7 +86,7 @@ head:
 
 
 ### indeed_eg -> https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt
-status=401 final=https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt bytes=0 links=0 words=0
+status=403 final=https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt bytes=0 links=0 words=0
 head: 
 
 
