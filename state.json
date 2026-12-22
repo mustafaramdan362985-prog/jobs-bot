@@ -1421,7 +1421,24 @@
   "wz-654dbf46-b233-4898-ad44-8ceedbd7b985": "2026-12-22T12:51+02:00",
   "wz-84a97123-f3dd-4279-9521-55ff6c674e41": "2026-12-22T12:51+02:00",
   "wz-e44c9618-f251-4bc3-aac9-34cae19084ed": "2026-12-22T12:51+02:00",
-  "wz-705ae759-c54c-490c-96e3-8877a4500374": "2026-12-22T12:51+02:00"
+  "wz-705ae759-c54c-490c-96e3-8877a4500374": "2026-12-22T12:51+02:00",
+  "wz-6dfc27c0-2aa1-41ac-a3d9-071a3395c876": "2026-12-22T13:47+02:00",
+  "wz-e4f6215b-0f29-41f0-98a7-7d14527e842f": "2026-12-22T13:47+02:00",
+  "wz-809b5fbf-af7c-43f0-96fb-484089e7b2b6": "2026-12-22T13:47+02:00",
+  "wz-4fee09f2-c3c6-4cd2-8bc2-f09c1bec7c83": "2026-12-22T13:47+02:00",
+  "wz-03dbadb2-8ba6-4dfb-a1ca-26bb1e438b48": "2026-12-22T13:47+02:00",
+  "wz-383268f7-515a-42ea-afeb-79ac438b713b": "2026-12-22T13:47+02:00",
+  "wz-b7c3f11f-5b7a-443c-948a-67edfb697258": "2026-12-22T13:47+02:00",
+  "wz-3258479a-8183-46df-845d-8a626b24edac": "2026-12-22T13:47+02:00",
+  "wz-98627132-ab68-4861-8acc-3686d382952b": "2026-12-22T13:47+02:00",
+  "wz-a7ed61b5-6cc1-413d-84e9-b8208f0eeb3b": "2026-12-22T13:47+02:00",
+  "wz-df0201ed-b793-4828-a0f0-9311f84fadb0": "2026-12-22T13:47+02:00",
+  "wz-888ec31f-7d49-4943-ab95-be88af8ca714": "2026-12-22T13:47+02:00",
+  "wz-0912e7a5-d9be-4c1e-9b54-da2b80457f2e": "2026-12-22T13:47+02:00",
+  "wz-6e25535b-c967-47ee-9f40-826f8a0e2c17": "2026-12-22T13:47+02:00",
+  "wz-efb5eb62-0744-4f6c-823d-6be835deb47e": "2026-12-22T13:47+02:00",
+  "wz-faec626f-c728-47dd-9d2b-6ce274d89ed1": "2026-12-22T13:47+02:00",
+  "wz-1fd710ad-2bc1-4302-a77f-e5b943e70387": "2026-12-22T13:47+02:00"
  },
  "jobs": [
   {
@@ -1648,9 +1665,24 @@
    "url": "https://wuzzuf.net/jobs/p/wxfmnrajpvsp-junior-facility-engineer-hard-services-tepco-s-a-e-giza-egypt",
    "blob": "Junior Facility Engineer – Hard Services Bachelor's degree in Electrical or Mechanical Engineering. 0–2 years of experience in Facility Management or Maintenance. Good knowledge of electrical systems, HVAC, plumbing, and firefighting systems. Understanding of preventive and corrective maintenance practices. Ability to read technical drawings and Single Line Diagrams (SLDs). Basic knowledge of AutoCAD is preferred. Good troubleshooting, c Facility Management Engineering HVAC Maintenance Troubleshooting AutoCAD Mechanical Engineering",
    "added": "2026-12-22T03:02+02:00"
+  },
+  {
+   "id": "wz-0912e7a5-d9be-4c1e-9b54-da2b80457f2e",
+   "source": "Wuzzuf",
+   "title": "Associate QA Automation Tester",
+   "company": "Yodawy",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 2,
+   "posted": "12/22/2026 13:05:09",
+   "url": "https://wuzzuf.net/jobs/p/xyqll5br8vah-associate-qa-automation-tester-yodawy-giza-egypt",
+   "blob": "Associate QA Automation Tester Bachelor’s degree in Computer Science, Engineering, or a related field. 0–2 years of experience in QA software testing (Manual and Automation) Certified ISTQB Foundation level is Preferred . Exposure to automation frameworks using Appium, Selenium, Playwright or similar tools. Hands-on experience in API testing for RESTful services using Postman, or automation frameworks. Familiarity with integrat QA Software Testing Automation Testing Automation Testing Computer Science Information Technology (IT) ISTQB SQL Agile Engineering Selenium",
+   "added": "2026-12-22T13:47+02:00"
   }
  ],
- "last_run": "2026-12-22 12:51 (القاهرة)",
+ "last_run": "2026-12-22 13:47 (القاهرة)",
  "last_daily": "2026-12-22",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
