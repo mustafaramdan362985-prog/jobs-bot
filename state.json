@@ -1937,7 +1937,23 @@
   "wz-c12ac80e-ba53-4ae8-a2c8-2aad77d3a40c": "2026-12-23T14:59+02:00",
   "wz-3b622a53-e233-44fe-ac8b-4df4e0233a73": "2026-12-23T14:59+02:00",
   "wz-9d1ceb91-21c1-43eb-bf1f-00eaede502c8": "2026-12-23T14:59+02:00",
-  "wz-b7170050-ddd1-4ce4-944b-f66ccd5c895e": "2026-12-23T14:59+02:00"
+  "wz-b7170050-ddd1-4ce4-944b-f66ccd5c895e": "2026-12-23T14:59+02:00",
+  "wz-ade8f2dd-c7ee-472f-a933-3df7eb188f1e": "2026-12-23T16:02+02:00",
+  "wz-2a5bf001-ebfa-4eb1-934e-829aa8d71596": "2026-12-23T16:02+02:00",
+  "wz-3a29978c-e7fd-41d3-9218-75f7f925aba6": "2026-12-23T16:02+02:00",
+  "wz-35c4108f-2972-4a22-8568-df24d3001de7": "2026-12-23T16:02+02:00",
+  "wz-11f23a45-4065-4316-afaa-0e3d3a3de8c2": "2026-12-23T16:02+02:00",
+  "wz-bf7edfe9-3977-4b6d-a48e-9ee939a1145a": "2026-12-23T16:02+02:00",
+  "wz-2ea7271d-4408-4a67-85ca-fbfef3bf31ce": "2026-12-23T16:02+02:00",
+  "wz-18f6258a-1d81-4b75-b307-5985a6d1e486": "2026-12-23T16:02+02:00",
+  "wz-ea928f7b-c702-44f2-a129-5bc875f56427": "2026-12-23T16:02+02:00",
+  "wz-d165b887-4d2d-4df4-b21c-09b4aca6cb37": "2026-12-23T16:02+02:00",
+  "wz-ee7f6b98-2cd8-449c-bab4-ccca179a55cd": "2026-12-23T16:02+02:00",
+  "wz-42138c0f-5b56-45b8-9ece-610f6deea2c2": "2026-12-23T16:02+02:00",
+  "wz-6d7fa766-79a4-4f5f-a4c4-1d2532850891": "2026-12-23T16:02+02:00",
+  "wz-351b9ea8-9027-4796-9c22-7c6cdc5be56f": "2026-12-23T16:02+02:00",
+  "wz-581c9702-79fe-42b2-9e07-d0ed22e31a84": "2026-12-23T16:02+02:00",
+  "wz-584757a0-7bfe-42a5-ae26-533dd08e24ef": "2026-12-23T16:02+02:00"
  },
  "jobs": [
   {
@@ -2254,9 +2270,24 @@
    "url": "https://wuzzuf.net/jobs/p/olyvxmg2gedu-junior-maintenance-engineer-nile-sugar-alexandria-egypt",
    "blob": "Junior Maintenance Engineer Bachelor of Mechanical Engineering . 0-2 years of Experience. English (Good). Engineering Maintenance Mechanical",
    "added": "2026-12-23T03:05+02:00"
+  },
+  {
+   "id": "wz-d165b887-4d2d-4df4-b21c-09b4aca6cb37",
+   "source": "Wuzzuf",
+   "title": "Junior Developer",
+   "company": "al-massagroup",
+   "city": "Cairo",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 3,
+   "posted": "12/23/2026 15:23:24",
+   "url": "https://wuzzuf.net/jobs/p/yic8qvfmollf-junior-developer-al-massagroup-cairo-egypt",
+   "blob": "Junior Developer Bachelor’s degree in Computer Science, Software Engineering, or a related field. 0-3 years of professional experience in software development or a similar role. Familiarity with programming languages and platforms such as AI platforms, RPA Platforms and C#, Python, or JavaScript. Understanding of software development life cycle (SDLC) and agile methodologies. Basic knowledge of databases and SQL.  Software Development Analytical Thinking AI Artificial Intelligence (AI) Automation Engineering Automation Systems Robotics Process Automation",
+   "added": "2026-12-23T16:02+02:00"
   }
  ],
- "last_run": "2026-12-23 14:59 (القاهرة)",
+ "last_run": "2026-12-23 16:02 (القاهرة)",
  "last_daily": "2026-12-23",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
