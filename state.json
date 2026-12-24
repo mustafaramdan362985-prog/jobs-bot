@@ -2174,7 +2174,24 @@
   "wz-3e03d13c-3be1-46dd-88fb-51908b5bacdb": "2026-12-24T09:06+02:00",
   "wz-8c17963d-6ad5-42c3-a471-4ae65e96579b": "2026-12-24T10:18+02:00",
   "wz-978d1386-5a31-418a-be45-e09a42667d07": "2026-12-24T10:18+02:00",
-  "wz-985eb81d-adec-4b77-9815-a64db2f5c4c8": "2026-12-24T10:18+02:00"
+  "wz-985eb81d-adec-4b77-9815-a64db2f5c4c8": "2026-12-24T10:18+02:00",
+  "wz-200be035-aa1a-49ff-bedf-186ff0aca6dc": "2026-12-24T11:54+02:00",
+  "wz-7213ddd7-b39e-4e9e-873c-6a6a065a5678": "2026-12-24T11:54+02:00",
+  "wz-43614a79-8cbd-4c93-9dfd-8e473a113d1c": "2026-12-24T11:54+02:00",
+  "wz-de8d643a-aba3-4eeb-920e-2e6839bd167c": "2026-12-24T11:54+02:00",
+  "wz-431a3be5-d4b0-46ef-9e65-603bca287ac7": "2026-12-24T11:54+02:00",
+  "wz-38892651-aecf-4725-8685-d861a0b13187": "2026-12-24T11:54+02:00",
+  "wz-e42d996f-e991-436f-bf17-6c290984b60e": "2026-12-24T11:54+02:00",
+  "wz-c444c411-abd4-4f62-8b16-1b6fe171695d": "2026-12-24T11:54+02:00",
+  "wz-1fdcc6d2-49be-4433-89df-a44aced72e97": "2026-12-24T11:54+02:00",
+  "wz-ada9c90c-8ef1-435e-80b3-26f484745952": "2026-12-24T11:54+02:00",
+  "wz-66917267-d820-486c-be0f-0ed7fb23857b": "2026-12-24T11:54+02:00",
+  "wz-464b8ef1-1bb4-41b8-b48b-fdf5d338d351": "2026-12-24T11:54+02:00",
+  "wz-811ea0d9-3286-4fbf-b6f6-b7cf182ec241": "2026-12-24T11:54+02:00",
+  "wz-afc0d32c-2fbf-4b89-9bcd-41aba1fab9a2": "2026-12-24T11:54+02:00",
+  "wz-983006d4-0b74-4cb2-9d36-f9823e7c7a73": "2026-12-24T11:54+02:00",
+  "wz-844da55d-98fd-40c3-9427-2ad92a85819f": "2026-12-24T11:54+02:00",
+  "wz-e40fb2ff-94c3-4718-8222-c1c1eacbd547": "2026-12-24T11:54+02:00"
  },
  "jobs": [
   {
@@ -2566,9 +2583,24 @@
    "url": "https://wuzzuf.net/jobs/p/ohgd6clb22pj-quality-assurance-control-engineer-gulsan-egypt-non-woven-industries-giza-egypt",
    "blob": "Quality Assurance /Control Engineer Bachelor's degree in Chemical, Textile, and Industrial Engineering. From 0 to 3 years of experience. No military obligation for male candidates. A very good command of English is a must. Excellent leadership, communication, and analytical skills. Excellent attention to detail and data integrity. Proficient in using Microsoft Excel, Word, and PowerPoint. Focus on teamwork. Maximum 28 years old. Liv Quality Control Quality Assurance Engineering Quality Textile Engineer Industrial Engineer QA QC English Textile Chemistry",
    "added": "2026-12-24T09:06+02:00"
+  },
+  {
+   "id": "wz-431a3be5-d4b0-46ef-9e65-603bca287ac7",
+   "source": "Wuzzuf",
+   "title": "Junior Production Engineer",
+   "company": "FlexFilms Egypt",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 1,
+   "posted": "12/24/2026 11:34:45",
+   "url": "https://wuzzuf.net/jobs/p/9h2yy7qihalo-junior-production-engineer-flexfilms-egypt-giza-egypt",
+   "blob": "Junior Production Engineer Education: A Bachelor’s degree in Mechanical Engineering/ Chemical Engineering or a related field is essential. Experience: This is an Entry Level position, perfect for fresh graduates or those with 0-1 years of experience. Technical Prowess: a solid understanding of Production processes. Methodologies: Familiarity with Lean Manufacturing and Process Optimization is a major plus. Soft Skills: Stro Chemical Engineering Manufacturing Mechanical Mechanical Engineering Engineering Production Lean Manufacturing Quality Control AutoCAD Process Optimization Technical Reporting Problem Solving",
+   "added": "2026-12-24T11:54+02:00"
   }
  ],
- "last_run": "2026-12-24 10:18 (القاهرة)",
+ "last_run": "2026-12-24 11:54 (القاهرة)",
  "last_daily": "2026-12-24",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
