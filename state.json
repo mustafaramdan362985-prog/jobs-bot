@@ -2211,7 +2211,20 @@
   "wz-318abfb8-7033-4f0a-9de5-a612c02fbb9d": "2026-12-24T13:49+02:00",
   "wz-a8268a38-514d-4c17-bc6b-04c8c5c8c22e": "2026-12-24T13:49+02:00",
   "wz-1081c2b0-9ace-41e0-90da-0d3e1f5b0ee5": "2026-12-24T13:49+02:00",
-  "wz-4b9216f0-aad6-44c0-94d4-4be4bcdd7fa7": "2026-12-24T13:49+02:00"
+  "wz-4b9216f0-aad6-44c0-94d4-4be4bcdd7fa7": "2026-12-24T13:49+02:00",
+  "wz-39cc55c4-554b-4831-9104-97b9e3142fec": "2026-12-24T14:58+02:00",
+  "wz-96d37840-391d-4bb2-ad3e-d940d3c05a5a": "2026-12-24T14:58+02:00",
+  "wz-c52f1363-197a-40e1-b568-164a5c6a4f0d": "2026-12-24T14:58+02:00",
+  "wz-84c633a7-6886-4176-84e5-ad3f1e9a9d39": "2026-12-24T14:58+02:00",
+  "wz-3a3e6c92-ad69-43d9-acdb-1576cdd523a2": "2026-12-24T14:58+02:00",
+  "wz-6a37079a-2616-48ab-89eb-8916f4425173": "2026-12-24T14:58+02:00",
+  "wz-0c1e1a49-3038-4e21-aa71-4fbe0ebb1ef0": "2026-12-24T14:58+02:00",
+  "wz-58c42020-c8dd-4b2b-a8c4-566f44bf7bf1": "2026-12-24T14:58+02:00",
+  "wz-1c351da6-ab8d-4118-979f-4716d9fc5141": "2026-12-24T14:58+02:00",
+  "wz-982caf0d-059d-4489-b470-29de62b36817": "2026-12-24T14:58+02:00",
+  "wz-f35775ba-04d1-4939-8fc8-ebf9013ab16f": "2026-12-24T14:58+02:00",
+  "wz-a81b90b8-2aae-4c93-b0c9-7bd19dae789c": "2026-12-24T14:58+02:00",
+  "wz-2ef569eb-d2fe-43cb-8187-37f0929f9703": "2026-12-24T14:58+02:00"
  },
  "jobs": [
   {
@@ -2633,9 +2646,39 @@
    "url": "https://wuzzuf.net/jobs/p/yajthdaa9ztv-ipc-plastic-engineer-mamiba-giza-egypt",
    "blob": "IPC – Plastic Engineer Bachelor’s degree in Engineering, preferably Chemical, Production Engineering or a related field. 6 months to 2 years of experience in plastic manufacturing. Previous experience in IPC or Quality Control within a plastic manufacturing environment. Good knowledge of plastic injection and blow molding processes. Knowledge of printing processes and quality inspection techniques. Good understanding of Production Chemistry Engineering Plastics Engineering IPC",
    "added": "2026-12-24T12:55+02:00"
+  },
+  {
+   "id": "wz-96d37840-391d-4bb2-ad3e-d940d3c05a5a",
+   "source": "Wuzzuf",
+   "title": "Planning Engineer",
+   "company": "Cellopack for Packaging Industries",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 2,
+   "posted": "12/24/2026 14:40:02",
+   "url": "https://wuzzuf.net/jobs/p/mj3xtbufmebs-planning-engineer-cellopack-for-packaging-industries-giza-egypt",
+   "blob": "Planning Engineer Bachelor's degree in production engineering or Applied Arts. 6 months -1 years of experience related to production planning. must be resident in 6th of October or el sheikh Zayed Engineering Planning Project Management",
+   "added": "2026-12-24T14:58+02:00"
+  },
+  {
+   "id": "wz-3a3e6c92-ad69-43d9-acdb-1576cdd523a2",
+   "source": "Wuzzuf",
+   "title": "Maintenance Engineer - Mobile",
+   "company": "Raya Distribution",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": 1,
+   "exp_max": 2,
+   "posted": "12/24/2026 14:23:15",
+   "url": "https://wuzzuf.net/jobs/p/d1pt6wizjzep-maintenance-engineer-mobile-raya-distribution-giza-egypt",
+   "blob": "Maintenance Engineer - Mobile Communication Skills Presentation Skills Leadership Skills Time Management Technical and theoretical know-how on GSM Technical and theoretical know-how on ESD Technical know-how on trouble-shooting Understanding quality of repair and its impact on revenues and profit Hardware repair Problem-solving Time management Customer service Presentation repairs Maintanance Team Leadership Communication Engineering Information Technology (IT) Maintenance Mechanical Engineering Repair",
+   "added": "2026-12-24T14:58+02:00"
   }
  ],
- "last_run": "2026-12-24 13:49 (القاهرة)",
+ "last_run": "2026-12-24 14:58 (القاهرة)",
  "last_daily": "2026-12-24",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
