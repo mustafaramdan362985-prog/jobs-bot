@@ -2191,7 +2191,19 @@
   "wz-afc0d32c-2fbf-4b89-9bcd-41aba1fab9a2": "2026-12-24T11:54+02:00",
   "wz-983006d4-0b74-4cb2-9d36-f9823e7c7a73": "2026-12-24T11:54+02:00",
   "wz-844da55d-98fd-40c3-9427-2ad92a85819f": "2026-12-24T11:54+02:00",
-  "wz-e40fb2ff-94c3-4718-8222-c1c1eacbd547": "2026-12-24T11:54+02:00"
+  "wz-e40fb2ff-94c3-4718-8222-c1c1eacbd547": "2026-12-24T11:54+02:00",
+  "wz-e918a9fb-baa0-48a9-8efd-4c464586c76c": "2026-12-24T12:55+02:00",
+  "wz-18e253cb-c897-42c3-a525-c6eeeace8bb1": "2026-12-24T12:55+02:00",
+  "wz-6d749622-8c23-4f9d-85b4-e80f99134c70": "2026-12-24T12:55+02:00",
+  "wz-df157e08-bf1d-4019-9044-823b8f14e09e": "2026-12-24T12:55+02:00",
+  "wz-3a2f1691-8976-4641-9329-0af553744f82": "2026-12-24T12:55+02:00",
+  "wz-0c02da2e-026a-4572-a855-9cc6a554204a": "2026-12-24T12:55+02:00",
+  "wz-788b2e44-5dbb-48a3-a614-efbebc887f8f": "2026-12-24T12:55+02:00",
+  "wz-1de9ea98-8cda-4344-ae50-fb9ddd82ecce": "2026-12-24T12:55+02:00",
+  "wz-b7c5908c-8d3b-4ec7-8b56-d54a48cbc9f9": "2026-12-24T12:55+02:00",
+  "wz-b407ecf4-7fbf-4fce-a818-e4bf8ef75b5f": "2026-12-24T12:55+02:00",
+  "wz-96501304-ff4d-43a5-987b-8a5a76bcfd8e": "2026-12-24T12:55+02:00",
+  "wz-02dc55b4-9df3-4ac7-84e8-917d4a02dd2b": "2026-12-24T12:55+02:00"
  },
  "jobs": [
   {
@@ -2598,9 +2610,24 @@
    "url": "https://wuzzuf.net/jobs/p/9h2yy7qihalo-junior-production-engineer-flexfilms-egypt-giza-egypt",
    "blob": "Junior Production Engineer Education: A Bachelor’s degree in Mechanical Engineering/ Chemical Engineering or a related field is essential. Experience: This is an Entry Level position, perfect for fresh graduates or those with 0-1 years of experience. Technical Prowess: a solid understanding of Production processes. Methodologies: Familiarity with Lean Manufacturing and Process Optimization is a major plus. Soft Skills: Stro Chemical Engineering Manufacturing Mechanical Mechanical Engineering Engineering Production Lean Manufacturing Quality Control AutoCAD Process Optimization Technical Reporting Problem Solving",
    "added": "2026-12-24T11:54+02:00"
+  },
+  {
+   "id": "wz-e918a9fb-baa0-48a9-8efd-4c464586c76c",
+   "source": "Wuzzuf",
+   "title": "IPC – Plastic Engineer",
+   "company": "Mamiba",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": 1,
+   "exp_max": 2,
+   "posted": "12/24/2026 12:52:05",
+   "url": "https://wuzzuf.net/jobs/p/yajthdaa9ztv-ipc-plastic-engineer-mamiba-giza-egypt",
+   "blob": "IPC – Plastic Engineer Bachelor’s degree in Engineering, preferably Chemical, Production Engineering or a related field. 6 months to 2 years of experience in plastic manufacturing. Previous experience in IPC or Quality Control within a plastic manufacturing environment. Good knowledge of plastic injection and blow molding processes. Knowledge of printing processes and quality inspection techniques. Good understanding of Production Chemistry Engineering Plastics Engineering IPC",
+   "added": "2026-12-24T12:55+02:00"
   }
  ],
- "last_run": "2026-12-24 11:54 (القاهرة)",
+ "last_run": "2026-12-24 12:55 (القاهرة)",
  "last_daily": "2026-12-24",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
