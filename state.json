@@ -2170,7 +2170,8 @@
   "wz-2c4a3b71-169f-49f1-9d55-0bee203ab115": "2026-12-24T03:02+02:00",
   "wz-25c79260-17d8-4389-8e1f-3f0da29c2c76": "2026-12-24T03:02+02:00",
   "wz-c1301966-f413-40e3-b51e-e511cab30246": "2026-12-24T03:02+02:00",
-  "wz-5ce64cbc-d9c6-4025-b4a4-af66641e6a5e": "2026-12-24T03:02+02:00"
+  "wz-5ce64cbc-d9c6-4025-b4a4-af66641e6a5e": "2026-12-24T03:02+02:00",
+  "wz-3e03d13c-3be1-46dd-88fb-51908b5bacdb": "2026-12-24T09:06+02:00"
  },
  "jobs": [
   {
@@ -2547,10 +2548,25 @@
    "url": "https://wuzzuf.net/jobs/p/smm4amwiv6ob-production-planning-engineer-frank-noe-egypt-giza-egypt",
    "blob": "Production Planning Engineer Qualifications and education requirements Education : Bachelor's degree in Mechanical Engineering, Production Engineering, Industrial Engineering, or a related field. Experience : 0-2 years of relevant experience in material or production planning. Analytical Skills : Strong ability to analyze data, identify trends, and solve complex problems effectively. Teamwork : Ability to work collaboratively Mechanical Engineering Production Logistics Supply Chain Purchasing Supply Planning Engineering Mechanical English Production Engineering Production Planning",
    "added": "2026-12-24T03:02+02:00"
+  },
+  {
+   "id": "wz-3e03d13c-3be1-46dd-88fb-51908b5bacdb",
+   "source": "Wuzzuf",
+   "title": "Quality Assurance /Control Engineer",
+   "company": "Gulsan Egypt Non-Woven Industries",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 3,
+   "posted": "12/24/2026 08:45:25",
+   "url": "https://wuzzuf.net/jobs/p/ohgd6clb22pj-quality-assurance-control-engineer-gulsan-egypt-non-woven-industries-giza-egypt",
+   "blob": "Quality Assurance /Control Engineer Bachelor's degree in Chemical, Textile, and Industrial Engineering. From 0 to 3 years of experience. No military obligation for male candidates. A very good command of English is a must. Excellent leadership, communication, and analytical skills. Excellent attention to detail and data integrity. Proficient in using Microsoft Excel, Word, and PowerPoint. Focus on teamwork. Maximum 28 years old. Liv Quality Control Quality Assurance Engineering Quality Textile Engineer Industrial Engineer QA QC English Textile Chemistry",
+   "added": "2026-12-24T09:06+02:00"
   }
  ],
- "last_run": "2026-12-24 07:54 (القاهرة)",
- "last_daily": "2026-12-23",
+ "last_run": "2026-12-24 09:06 (القاهرة)",
+ "last_daily": "2026-12-24",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
  },
