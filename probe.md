@@ -14,13 +14,13 @@
 | forasna_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | forasna_api | 200 | 58861 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | gulftalent | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| indeed_eg | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
+| indeed_eg | 401 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | careerjet_html | 0 | 25 | 0 | 0 |  |  |  |
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
-| linkedin_guest | 429 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
+| linkedin_guest | 200 | 29870 | 10 | 40 |  |  |  |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
@@ -86,7 +86,7 @@ head:
 
 
 ### indeed_eg -> https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt
-status=403 final=https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt bytes=0 links=0 words=0
+status=401 final=https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt bytes=0 links=0 words=0
 head: 
 
 
@@ -116,8 +116,8 @@ head:
 
 
 ### linkedin_guest -> https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0
-status=429 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=0 links=0 words=0
-head: 
+status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=29870 links=10 words=40
+head: <!DOCTYPE html> <li> <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-sea
 
 
 ### olx_jobs -> https://www.olx.com.eg/jobs/
