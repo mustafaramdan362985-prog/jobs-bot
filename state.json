@@ -2945,7 +2945,9 @@
   "wz-26cbcd76-7e79-4f28-8634-bf9819d8c996": "2026-12-26T18:40+02:00",
   "wz-0d65755e-c2d3-4aa3-8740-2d02268a6777": "2026-12-26T20:45+02:00",
   "wz-5b918b35-05e7-4438-aa05-bd8e905b66f6": "2026-12-26T20:45+02:00",
-  "wz-651269b4-add0-4c77-9ebe-1ec1424550e9": "2026-12-26T21:39+02:00"
+  "wz-651269b4-add0-4c77-9ebe-1ec1424550e9": "2026-12-26T21:39+02:00",
+  "wz-f6dfebb4-4adc-4990-b33d-a683be77a795": "2026-12-26T22:39+02:00",
+  "wz-39696176-8302-4ed9-9377-fac09f090473": "2026-12-26T22:39+02:00"
  },
  "jobs": [
   {
@@ -3547,9 +3549,24 @@
    "url": "https://wuzzuf.net/jobs/p/8aa4dn0cxopm-mechanical-technical-office-engineer-top-fixing-giza-egypt",
    "blob": "Mechanical Technical Office Engineer Educational Background: A Bachelor’s degree in Mechanical Engineering is essential. Experience Level: We are looking for Entry Level talent with 0-2 years of experience in a technical office environment. Technical Mastery: Proficiency in AutoCAD and Microsoft Office is a must for creating detailed technical documentation. Core Competencies: Strong understanding of Mechanical Engineering principles Mechanical Engineering Technical Office Microsoft Office Mechanical AutoCAD HVAC Firefighting Systems Plumbing Systems Quantity Surveying Shop Drawings",
    "added": "2026-12-26T03:00+02:00"
+  },
+  {
+   "id": "wz-f6dfebb4-4adc-4990-b33d-a683be77a795",
+   "source": "Wuzzuf",
+   "title": "Junior Architecture Site Engineer",
+   "company": "EMS Solutions",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 2,
+   "posted": "12/26/2026 22:03:48",
+   "url": "https://wuzzuf.net/jobs/p/v7z4vjtdyxjd-junior-architecture-site-engineer-ems-solutions-giza-egypt",
+   "blob": "Junior Architecture Site Engineer • B.Sc. in Architectural Engineering • 1–2 years of experience • Proficiency in AutoCAD and SketchUp; Revit and 3ds Max are a plus • Good design sense and attention to detail • Good communication skills and eagerness to learn Architecture Civil Engineering Engineering AutoCAD Architectural Engineering",
+   "added": "2026-12-26T22:39+02:00"
   }
  ],
- "last_run": "2026-12-26 21:39 (القاهرة)",
+ "last_run": "2026-12-26 22:39 (القاهرة)",
  "last_daily": "2026-12-26",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
