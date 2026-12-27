@@ -2948,7 +2948,9 @@
   "wz-651269b4-add0-4c77-9ebe-1ec1424550e9": "2026-12-26T21:39+02:00",
   "wz-f6dfebb4-4adc-4990-b33d-a683be77a795": "2026-12-26T22:39+02:00",
   "wz-39696176-8302-4ed9-9377-fac09f090473": "2026-12-26T22:39+02:00",
-  "wz-09269162-d0ae-4754-8502-797c29bb7c3f": "2026-12-27T01:36+02:00"
+  "wz-09269162-d0ae-4754-8502-797c29bb7c3f": "2026-12-27T01:36+02:00",
+  "wz-5c98a431-4278-479b-9216-9c22dcce5d9e": "2026-12-27T09:24+02:00",
+  "wz-2f49564f-5340-4f9b-9a2d-fdf31e3ae05c": "2026-12-27T09:24+02:00"
  },
  "jobs": [
   {
@@ -3565,10 +3567,25 @@
    "url": "https://wuzzuf.net/jobs/p/v7z4vjtdyxjd-junior-architecture-site-engineer-ems-solutions-giza-egypt",
    "blob": "Junior Architecture Site Engineer • B.Sc. in Architectural Engineering • 1–2 years of experience • Proficiency in AutoCAD and SketchUp; Revit and 3ds Max are a plus • Good design sense and attention to detail • Good communication skills and eagerness to learn Architecture Civil Engineering Engineering AutoCAD Architectural Engineering",
    "added": "2026-12-26T22:39+02:00"
+  },
+  {
+   "id": "wz-5c98a431-4278-479b-9216-9c22dcce5d9e",
+   "source": "Wuzzuf",
+   "title": "Production Planning Engineer",
+   "company": "packtec",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": 1,
+   "exp_max": 2,
+   "posted": "12/27/2026 09:21:30",
+   "url": "https://wuzzuf.net/jobs/p/b6pc7k3solmh-production-planning-engineer-packtec-giza-egypt",
+   "blob": "Production Planning Engineer Bachelor’s degree in Industrial, Mechanical, Production, or Manufacturing Engineering. Proven experience in production planning, scheduling, or supply chain within a manufacturing environment. Strong knowledge of production processes, lean manufacturing, and capacity planning. Proficiency in planning/ERP tools and MS Excel. Strong analytical, problem-solving, and decision-making skills. Excellent  Engineering engineer Mechanical Engineering Planning Engineer Planning Production Production Planning Manufacturing ERP",
+   "added": "2026-12-27T09:24+02:00"
   }
  ],
- "last_run": "2026-12-27 08:56 (القاهرة)",
- "last_daily": "2026-12-26",
+ "last_run": "2026-12-27 09:24 (القاهرة)",
+ "last_daily": "2026-12-27",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
  },
@@ -3585,6 +3602,7 @@
   "2026-12-23": 10,
   "2026-12-24": 11,
   "2026-12-25": 12,
-  "2026-12-26": 13
+  "2026-12-26": 13,
+  "2026-12-27": 14
  }
 }
