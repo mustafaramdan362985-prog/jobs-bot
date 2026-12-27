@@ -2,7 +2,7 @@
 
 | source | status | bytes | job-links | job-words | content-type | server | cf |
 |---|---|---|---|---|---|---|---|
-| wuzzuf_api | 200 | 3236 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
+| wuzzuf_api | 200 | 3214 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
@@ -19,15 +19,15 @@
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| adzuna_eg | 503 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
-| linkedin_guest | 200 | 29867 | 10 | 40 | text/html; charset=utf-8 | cloudflare | cloudflare |
+| adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
+| linkedin_guest | 200 | 29915 | 10 | 40 | text/html; charset=utf-8 | cloudflare | cloudflare |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
-status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3236 links=0 words=0
-head: { "meta": { "totalResultsCount": 180 }, "data": [ { "type": "jobSearch", "id": "5cc16dfe-cf68-4f7a-bc05-bca8135d9359", "attributes": { "computedFields": [ { "na
+status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3214 links=0 words=0
+head: { "meta": { "totalResultsCount": 4683 }, "data": [ { "type": "jobSearch", "id": "09269162-d0ae-4754-8502-797c29bb7c3f", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -111,12 +111,12 @@ head:
 
 
 ### adzuna_eg -> https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer
-status=503 final=https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer bytes=0 links=0 words=0
+status=400 final=https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer bytes=0 links=0 words=0
 head: 
 
 
 ### linkedin_guest -> https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0
-status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=29867 links=10 words=40
+status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=29915 links=10 words=40
 head: <!DOCTYPE html> <li> <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-sea
 
 
