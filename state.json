@@ -3064,7 +3064,13 @@
   "wz-d74a9350-0ef1-457e-8bbb-3343b4ea0c91": "2026-12-28T09:51+02:00",
   "wz-3f671b74-de1e-4ef5-9f3e-2e811cad89ac": "2026-12-28T09:51+02:00",
   "wz-81305906-ee2e-44de-8a22-cb9e834bd2e4": "2026-12-28T09:51+02:00",
-  "wz-6ca6d54a-3d33-43b3-88d7-e9bb2235f343": "2026-12-28T09:51+02:00"
+  "wz-6ca6d54a-3d33-43b3-88d7-e9bb2235f343": "2026-12-28T09:51+02:00",
+  "wz-3f935897-e6f0-4743-8ffe-0b5884b2bec3": "2026-12-28T11:04+02:00",
+  "wz-380b5ac5-8fe9-40ed-a002-cdc2152e9dd4": "2026-12-28T11:04+02:00",
+  "wz-4dccf464-23a1-4606-9527-39740d368233": "2026-12-28T11:04+02:00",
+  "wz-f2a0bd97-b50a-4286-a679-35fc3399c9b0": "2026-12-28T11:04+02:00",
+  "wz-00285719-8313-44c7-9883-644062f30d8f": "2026-12-28T11:04+02:00",
+  "wz-e3f49bc8-c6eb-42dc-b81d-f7fa354f53ab": "2026-12-28T11:04+02:00"
  },
  "jobs": [
   {
@@ -3711,9 +3717,24 @@
    "url": "https://wuzzuf.net/jobs/p/vafx6jssluod-junior-electrical-engineer-fresh-graduate-rubex-egypt-alexandria-egypt",
    "blob": "Junior Electrical Engineer (Fresh Graduate) Bachelor's degree in Electrical Engineering. Fresh graduate. Good knowledge of electrical engineering principles. Basic knowledge of AutoCAD. Good communication and teamwork skills. Ability to learn quickly and work under pressure. Strong problem-solving and analytical skills. Good command of Microsoft Office. Electrical Engineering Engineering",
    "added": "2026-12-28T09:29+02:00"
+  },
+  {
+   "id": "wz-4dccf464-23a1-4606-9527-39740d368233",
+   "source": "Wuzzuf",
+   "title": "Electrical Maintenance Engineer",
+   "company": "Gulsan Egypt Non-Woven Industries",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 4,
+   "posted": "12/28/2026 10:38:56",
+   "url": "https://wuzzuf.net/jobs/p/rhz6mqomfay3-electrical-maintenance-engineer-gulsan-egypt-non-woven-industries-giza-egypt",
+   "blob": "Electrical Maintenance Engineer Bachelor’s degree in electrical engineering. 0 – 4 years experience as a electrical engineer. Excellent command of English a must. Deep knowledge of electrical manufacturing processes. Good communication skills. Problem-solving and analytical skills. Focus on team working. Maximum 29 years old. Living in 6th of October city. Male candidates only. No military obligation. Communication Electrical Engineer Manufacturing Electrical Mechanical Engineering Manufacturing Industry Maintenance Engineering Maintenance Engineering Electrical Engineering",
+   "added": "2026-12-28T11:04+02:00"
   }
  ],
- "last_run": "2026-12-28 09:51 (القاهرة)",
+ "last_run": "2026-12-28 11:04 (القاهرة)",
  "last_daily": "2026-12-28",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
