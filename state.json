@@ -3055,7 +3055,11 @@
   "wz-102417f0-ca5d-4e05-8936-ee658bdcb94d": "2026-12-28T00:40+02:00",
   "wz-476accce-3725-4d97-83d6-3f0182cbb73e": "2026-12-28T01:37+02:00",
   "wz-a2a3f526-b162-4dd9-91b3-e2b57f4eb7af": "2026-12-28T05:59+02:00",
-  "wz-254cb7dd-7819-4518-878a-f9a1a5f16e3f": "2026-12-28T05:59+02:00"
+  "wz-254cb7dd-7819-4518-878a-f9a1a5f16e3f": "2026-12-28T05:59+02:00",
+  "wz-a451408d-a563-4787-976d-c2ee25756cb1": "2026-12-28T09:29+02:00",
+  "wz-babb66da-3a23-40d7-a8c0-5b6b7e5eedc8": "2026-12-28T09:29+02:00",
+  "wz-2f73d20a-7b46-4077-b6c7-6fbf423f1eae": "2026-12-28T09:29+02:00",
+  "wz-00080af2-2b28-4811-8e23-f9988f7ea5d1": "2026-12-28T09:29+02:00"
  },
  "jobs": [
   {
@@ -3687,10 +3691,25 @@
    "url": "https://wuzzuf.net/jobs/p/b6pc7k3solmh-production-planning-engineer-packtec-giza-egypt",
    "blob": "Production Planning Engineer Bachelor’s degree in Industrial, Mechanical, Production, or Manufacturing Engineering. Proven experience in production planning, scheduling, or supply chain within a manufacturing environment. Strong knowledge of production processes, lean manufacturing, and capacity planning. Proficiency in planning/ERP tools and MS Excel. Strong analytical, problem-solving, and decision-making skills. Excellent  Engineering engineer Mechanical Engineering Planning Engineer Planning Production Production Planning Manufacturing ERP",
    "added": "2026-12-27T09:24+02:00"
+  },
+  {
+   "id": "wz-a451408d-a563-4787-976d-c2ee25756cb1",
+   "source": "Wuzzuf",
+   "title": "Junior Electrical Engineer (Fresh Graduate)",
+   "company": "Rubex Egypt",
+   "city": "Alexandria",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": 1,
+   "posted": "12/28/2026 09:18:05",
+   "url": "https://wuzzuf.net/jobs/p/vafx6jssluod-junior-electrical-engineer-fresh-graduate-rubex-egypt-alexandria-egypt",
+   "blob": "Junior Electrical Engineer (Fresh Graduate) Bachelor's degree in Electrical Engineering. Fresh graduate. Good knowledge of electrical engineering principles. Basic knowledge of AutoCAD. Good communication and teamwork skills. Ability to learn quickly and work under pressure. Strong problem-solving and analytical skills. Good command of Microsoft Office. Electrical Engineering Engineering",
+   "added": "2026-12-28T09:29+02:00"
   }
  ],
- "last_run": "2026-12-28 07:11 (القاهرة)",
- "last_daily": "2026-12-27",
+ "last_run": "2026-12-28 09:29 (القاهرة)",
+ "last_daily": "2026-12-28",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
  },
@@ -3708,6 +3727,7 @@
   "2026-12-24": 11,
   "2026-12-25": 12,
   "2026-12-26": 13,
-  "2026-12-27": 14
+  "2026-12-27": 14,
+  "2026-12-28": 15
  }
 }
