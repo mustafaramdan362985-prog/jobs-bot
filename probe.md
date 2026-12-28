@@ -2,7 +2,7 @@
 
 | source | status | bytes | job-links | job-words | content-type | server | cf |
 |---|---|---|---|---|---|---|---|
-| wuzzuf_api | 200 | 3189 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
+| wuzzuf_api | 200 | 3248 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
@@ -20,14 +20,14 @@
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
-| linkedin_guest | 200 | 29802 | 10 | 38 | text/html; charset=utf-8 | cloudflare | cloudflare |
+| linkedin_guest | 200 | 29808 | 10 | 38 | text/html; charset=utf-8 | cloudflare | cloudflare |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
-status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3189 links=0 words=0
-head: { "meta": { "totalResultsCount": 4633 }, "data": [ { "type": "jobSearch", "id": "ffc2334d-59db-4bae-aef5-4ab2e9bcbe63", "attributes": { "computedFields": [ { "n
+status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3248 links=0 words=0
+head: { "meta": { "totalResultsCount": 4637 }, "data": [ { "type": "jobSearch", "id": "165ae814-ff5e-480c-9ff1-f2055b89a4c9", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -116,7 +116,7 @@ head:
 
 
 ### linkedin_guest -> https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0
-status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=29802 links=10 words=38
+status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=29808 links=10 words=38
 head: <!DOCTYPE html> <li> <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-sea
 
 
