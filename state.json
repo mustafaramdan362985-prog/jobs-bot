@@ -3178,7 +3178,15 @@
   "wz-684d5ee9-3f99-494e-89f5-ae3494c96962": "2026-12-29T10:59+02:00",
   "wz-88f14bb4-0f9c-440f-8bf5-fbe30d483918": "2026-12-29T10:59+02:00",
   "wz-85d2f456-4d24-43c0-b393-2a1495a96179": "2026-12-29T10:59+02:00",
-  "wz-92ff8598-81e5-4920-9c69-6d3f3b873a2f": "2026-12-29T10:59+02:00"
+  "wz-92ff8598-81e5-4920-9c69-6d3f3b873a2f": "2026-12-29T10:59+02:00",
+  "wz-12801483-fcc1-431f-a93b-cd20bfbaaecf": "2026-12-29T11:55+02:00",
+  "wz-ccb3ab43-df70-4718-a3c4-7fb2bc15d8aa": "2026-12-29T11:55+02:00",
+  "wz-4c1784ba-6940-437f-8182-cad584cb8d54": "2026-12-29T11:55+02:00",
+  "wz-857f73cd-c951-44cb-9bfa-27e5a525b05b": "2026-12-29T11:55+02:00",
+  "wz-02d093e6-0494-455d-a851-f90a0f868cbe": "2026-12-29T11:55+02:00",
+  "wz-9dfbae99-40c2-4e40-b38d-1285951f997c": "2026-12-29T11:55+02:00",
+  "wz-9262e62d-bbaf-416f-ac4e-f2ab448148fe": "2026-12-29T11:55+02:00",
+  "wz-8f088076-96bd-4372-bc10-054ec407a0e5": "2026-12-29T11:55+02:00"
  },
  "jobs": [
   {
@@ -3840,9 +3848,24 @@
    "url": "https://wuzzuf.net/jobs/p/rhz6mqomfay3-electrical-maintenance-engineer-gulsan-egypt-non-woven-industries-giza-egypt",
    "blob": "Electrical Maintenance Engineer Bachelor’s degree in electrical engineering. 0 – 4 years experience as a electrical engineer. Excellent command of English a must. Deep knowledge of electrical manufacturing processes. Good communication skills. Problem-solving and analytical skills. Focus on team working. Maximum 29 years old. Living in 6th of October city. Male candidates only. No military obligation. Communication Electrical Engineer Manufacturing Electrical Mechanical Engineering Manufacturing Industry Maintenance Engineering Maintenance Engineering Electrical Engineering",
    "added": "2026-12-28T11:04+02:00"
+  },
+  {
+   "id": "wz-9262e62d-bbaf-416f-ac4e-f2ab448148fe",
+   "source": "Wuzzuf",
+   "title": "Maintenance Engineer",
+   "company": "EGIC",
+   "city": "Giza",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": null,
+   "exp_max": null,
+   "posted": "12/29/2026 10:59:18",
+   "url": "https://wuzzuf.net/jobs/p/tawtzxihnxo7-maintenance-engineer-egic-giza-egypt",
+   "blob": "Maintenance Engineer Candidates should possess strong skills in Equipment Maintenance and Maintenance Engineering. Candidates should possess practical experience in Maintenance & Repair and Preventive Maintenance. Candidates should possess solid Electrical Maintenance knowledge and hands-on troubleshooting abilities. Relevant bachelor's degree in Mechanical Engineering, Electrical Engineering, or a related technical f Engineering Maintenance Mechanical Engineering Electronics Engineering PLC",
+   "added": "2026-12-29T11:55+02:00"
   }
  ],
- "last_run": "2026-12-29 10:59 (القاهرة)",
+ "last_run": "2026-12-29 11:55 (القاهرة)",
  "last_daily": "2026-12-29",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
