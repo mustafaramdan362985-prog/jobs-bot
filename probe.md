@@ -20,7 +20,7 @@
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
-| linkedin_guest | 429 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
+| linkedin_guest | 429 | 0 | 0 | 0 |  |  |  |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
