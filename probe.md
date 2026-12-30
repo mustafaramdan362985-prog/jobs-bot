@@ -2,7 +2,7 @@
 
 | source | status | bytes | job-links | job-words | content-type | server | cf |
 |---|---|---|---|---|---|---|---|
-| wuzzuf_api | 200 | 3218 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
+| wuzzuf_api | 200 | 3214 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
@@ -15,19 +15,19 @@
 | forasna_api | 200 | 58861 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | gulftalent | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | indeed_eg | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| careerjet_html | 200 | 8933 | 0 | 0 | text/html;charset=UTF-8 | nginx |  |
+| careerjet_html | 200 | 8931 | 0 | 0 | text/html;charset=UTF-8 | nginx |  |
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
-| linkedin_guest | 429 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
+| linkedin_guest | 200 | 29983 | 10 | 40 | text/html; charset=utf-8 | cloudflare | cloudflare |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
-status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3218 links=0 words=0
-head: { "meta": { "totalResultsCount": 4599 }, "data": [ { "type": "jobSearch", "id": "d5ddc1e1-de76-4314-9fcc-cb83643a4336", "attributes": { "computedFields": [ { "n
+status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3214 links=0 words=0
+head: { "meta": { "totalResultsCount": 4600 }, "data": [ { "type": "jobSearch", "id": "bb2524a5-662f-4c49-ba41-1bdef9cd049b", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -91,7 +91,7 @@ head:
 
 
 ### careerjet_html -> https://www.careerjet.com.eg/jobs?s=mechanical+engineer
-status=200 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=8933 links=0 words=0
+status=200 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=8931 links=0 words=0
 head: <!DOCTYPE html> <html lang="en" dir="ltr"> <head> <meta charset="utf-8"> <title>Careerjet</title> <meta name="viewport" content="width=device-width, initial-sca
 
 
@@ -116,8 +116,8 @@ head:
 
 
 ### linkedin_guest -> https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0
-status=429 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=0 links=0 words=0
-head: 
+status=200 final=https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical%20engineer&location=Egypt&start=0 bytes=29983 links=10 words=40
+head: <!DOCTYPE html> <li> <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-sea
 
 
 ### olx_jobs -> https://www.olx.com.eg/jobs/
