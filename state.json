@@ -3553,7 +3553,25 @@
   "wz-e5245b74-9625-426d-b1d0-bf28b620f7d7": "2026-12-30T10:56+02:00",
   "wz-583f182b-76d7-481c-95bc-94a1715bc35f": "2026-12-30T10:56+02:00",
   "wz-f730c13e-de32-40c8-a756-b8466b3b14f8": "2026-12-30T10:56+02:00",
-  "wz-748c9c4a-dd1c-469b-bf55-b6771a2605d2": "2026-12-30T10:56+02:00"
+  "wz-748c9c4a-dd1c-469b-bf55-b6771a2605d2": "2026-12-30T10:56+02:00",
+  "wz-5278e85d-ba17-499c-b1f8-3b0929f61ae8": "2026-12-30T11:52+02:00",
+  "wz-687f91fd-2116-471a-b652-47baff158f61": "2026-12-30T11:52+02:00",
+  "wz-5b7d10cd-13a0-4e58-a83e-b470133a92fc": "2026-12-30T11:52+02:00",
+  "wz-f51c43d2-2121-4deb-b7d2-deaadef15b85": "2026-12-30T11:52+02:00",
+  "wz-621a640a-b54f-4236-8b5b-59f14d8dd603": "2026-12-30T11:52+02:00",
+  "wz-19e2f912-c5f2-466a-be49-f7a89eb55678": "2026-12-30T11:52+02:00",
+  "wz-aeab5218-4710-4cf6-9045-b3c35a4cb441": "2026-12-30T11:52+02:00",
+  "wz-b75be6a7-18b8-42ee-8159-f0ee743225b2": "2026-12-30T11:52+02:00",
+  "wz-b8563c06-1594-4924-ab3c-93007b83ac4d": "2026-12-30T11:52+02:00",
+  "wz-b8cb05e1-6ab4-4c5d-9bb0-8c51a1dc0c70": "2026-12-30T11:52+02:00",
+  "wz-ff4db5ea-805d-4cba-8d53-aee4527712cd": "2026-12-30T11:52+02:00",
+  "wz-af6a4d07-f737-4ae6-b874-867c70fabadf": "2026-12-30T11:52+02:00",
+  "wz-996cd81c-1c7c-4766-bb5a-f1d309550b13": "2026-12-30T11:52+02:00",
+  "wz-6452ace3-3055-47b4-90c3-cdac77e45851": "2026-12-30T11:52+02:00",
+  "wz-12895618-bfa8-47e5-afb3-4e9350d5adf2": "2026-12-30T11:52+02:00",
+  "wz-2ab9069e-9196-431e-b2df-01ed6da4d5c6": "2026-12-30T11:52+02:00",
+  "wz-b48df5cb-d7b9-4955-ba4d-2da716bc1225": "2026-12-30T11:52+02:00",
+  "wz-83532a4a-ff2a-43ca-b728-5e88fe982a0f": "2026-12-30T11:52+02:00"
  },
  "jobs": [
   {
@@ -4320,9 +4338,24 @@
    "url": "https://wuzzuf.net/jobs/p/ujnp0ldp1cgb-mechanical-engineer-rubex-egypt-alexandria-egypt",
    "blob": "Mechanical Engineer Bachelor's degree in Mechanical Engineering. Experience in mechanical engineering is preferred. Good command of SolidWorks. Good knowledge of AutoCAD. Ability to read and interpret technical drawings. Good problem-solving and analytical skills. Ability to work effectively within a team. Engineering Mechanical Mechanical Engineering Electrical Engineering Maintenance SolidWorks AutoCAD",
    "added": "2026-12-30T03:00+02:00"
+  },
+  {
+   "id": "wz-b75be6a7-18b8-42ee-8159-f0ee743225b2",
+   "source": "Wuzzuf",
+   "title": "Junior Electrical Engineer",
+   "company": "Korea Hydro Nuclear Power co.LTD (KHNP)",
+   "city": "Matruh",
+   "country": "Egypt",
+   "level": "Entry Level",
+   "exp_min": 1,
+   "exp_max": null,
+   "posted": "12/30/2026 11:27:27",
+   "url": "https://wuzzuf.net/jobs/p/oronycvx8nm2-junior-electrical-engineer-korea-hydro-nuclear-power-co-ltd-khnp-matruh-egypt",
+   "blob": "Junior Electrical Engineer □ Requirements : - Bachelor’s Degree in Electric or I&C(Instrumentation and Control) Engineering - High Proficiency in Reading, Written and Spoken English - Minimum of 1 Years of experience in working as electric or I&C engineer on construction site - Proficiency in MS programs(Excel, Word) - Age from 25 to 45 years □ Preferences : - English Communication skills - Minimum of 3 years of experience  Communication Construction Electrical Engineering English Russian language",
+   "added": "2026-12-30T11:52+02:00"
   }
  ],
- "last_run": "2026-12-30 10:56 (القاهرة)",
+ "last_run": "2026-12-30 11:52 (القاهرة)",
  "last_daily": "2026-12-30",
  "sources": {
   "Wuzzuf": "تمام (400 وظيفة)"
