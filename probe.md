@@ -2,7 +2,7 @@
 
 | source | status | bytes | job-links | job-words | content-type | server | cf |
 |---|---|---|---|---|---|---|---|
-| wuzzuf_api | 200 | 3194 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
+| wuzzuf_api | 200 | 3243 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | bayt_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | bayt_rss | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | tanqeeb_root | 403 | 0 | 0 | 0 | text/html | awselb/2.0 |  |
@@ -15,19 +15,19 @@
 | forasna_api | 200 | 58861 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | gulftalent | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | indeed_eg | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| careerjet_html | 0 | 25 | 0 | 0 |  |  |  |
+| careerjet_html | 200 | 8931 | 0 | 0 | text/html;charset=UTF-8 | nginx |  |
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| adzuna_eg | 503 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
+| adzuna_eg | 400 | 0 | 0 | 0 | text/html | nginx/1.28.3 |  |
 | linkedin_guest | 429 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | olx_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | dubizzle_jobs | 503 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
 | jobrapido_eg | 0 | 52 | 0 | 0 |  |  |  |
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
-status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3194 links=0 words=0
-head: { "meta": { "totalResultsCount": 4665 }, "data": [ { "type": "jobSearch", "id": "4d39bf35-4331-4ee3-877a-beaff1ab3143", "attributes": { "computedFields": [ { "n
+status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3243 links=0 words=0
+head: { "meta": { "totalResultsCount": 4675 }, "data": [ { "type": "jobSearch", "id": "926e930d-d156-4836-90bb-b9302dd8ce2a", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -77,7 +77,7 @@ head:
 
 ### forasna_api -> https://forasna.com/api/jobs
 status=200 final=https://forasna.com/api/jobs bytes=58861 links=0 words=0
-head: { "meta": { "totalItems": "3254", "totalPages": 326, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
+head: { "meta": { "totalItems": "3267", "totalPages": 327, "currentPage": 1 }, "data": [ { "type": "job", "id": "15196", "attributes": { "title": "\u0645\u062f\u064a\
 
 
 ### gulftalent -> https://www.gulftalent.com/egypt/jobs
@@ -91,8 +91,8 @@ head:
 
 
 ### careerjet_html -> https://www.careerjet.com.eg/jobs?s=mechanical+engineer
-status=0 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=25 links=0 words=0
-head: <urlopen error timed out>
+status=200 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=8931 links=0 words=0
+head: <!DOCTYPE html> <html lang="en" dir="ltr"> <head> <meta charset="utf-8"> <title>Careerjet</title> <meta name="viewport" content="width=device-width, initial-sca
 
 
 ### careerjet_api -> http://public.api.careerjet.net/search?locale_code=en_EG&keywords=mechanical%20engineer&pagesize=10
@@ -111,7 +111,7 @@ head:
 
 
 ### adzuna_eg -> https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer
-status=503 final=https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer bytes=0 links=0 words=0
+status=400 final=https://api.adzuna.com/v1/api/jobs/eg/search/1?results_per_page=5&what=engineer bytes=0 links=0 words=0
 head: 
 
 
