@@ -14,8 +14,8 @@
 | forasna_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | forasna_api | 200 | 58861 | 0 | 0 | application/vnd.api+json | cloudflare | cloudflare |
 | gulftalent | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| indeed_eg | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
-| careerjet_html | 200 | 8931 | 0 | 0 | text/html;charset=UTF-8 | nginx |  |
+| indeed_eg | 401 | 0 | 0 | 0 | text/html | cloudflare | cloudflare |
+| careerjet_html | 0 | 25 | 0 | 0 |  |  |  |
 | careerjet_api | 200 | 62 | 0 | 0 | text/plain; charset=UTF-8 | nginx |  |
 | jooble_html | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
 | jooble_api | 403 | 0 | 0 | 0 | text/html; charset=UTF-8 | cloudflare | cloudflare |
@@ -27,7 +27,7 @@
 
 ### wuzzuf_api -> https://wuzzuf.net/api/search/job?page%5Bsize%5D=5
 status=200 final=https://wuzzuf.net/api/search/job?page%5Bsize%5D=5 bytes=3185 links=0 words=0
-head: { "meta": { "totalResultsCount": 4613 }, "data": [ { "type": "jobSearch", "id": "94f2268a-164c-4d49-94a7-cdb452ad1fc8", "attributes": { "computedFields": [ { "n
+head: { "meta": { "totalResultsCount": 4505 }, "data": [ { "type": "jobSearch", "id": "94f2268a-164c-4d49-94a7-cdb452ad1fc8", "attributes": { "computedFields": [ { "n
 
 
 ### bayt_html -> https://www.bayt.com/en/egypt/jobs/?q=mechanical+engineer
@@ -86,13 +86,13 @@ head:
 
 
 ### indeed_eg -> https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt
-status=403 final=https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt bytes=0 links=0 words=0
+status=401 final=https://eg.indeed.com/jobs?q=mechanical+engineer&l=Egypt bytes=0 links=0 words=0
 head: 
 
 
 ### careerjet_html -> https://www.careerjet.com.eg/jobs?s=mechanical+engineer
-status=200 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=8931 links=0 words=0
-head: <!DOCTYPE html> <html lang="en" dir="ltr"> <head> <meta charset="utf-8"> <title>Careerjet</title> <meta name="viewport" content="width=device-width, initial-sca
+status=0 final=https://www.careerjet.com.eg/jobs?s=mechanical+engineer bytes=25 links=0 words=0
+head: <urlopen error timed out>
 
 
 ### careerjet_api -> http://public.api.careerjet.net/search?locale_code=en_EG&keywords=mechanical%20engineer&pagesize=10
